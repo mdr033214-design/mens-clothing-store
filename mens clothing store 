@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOIR MEN | Premium Streetwear</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #080808;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #080808;
+  padding: 22px 15px;
+  text-align: center;
+  border-bottom: 1px solid #b99a55;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: 5px;
+  color: #d6b66b;
+}
+
+.tagline {
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin-top: 8px;
+  color: #aaa;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  padding: 17px 5px;
+  background: #111;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+nav a:hover { color: #d6b66b; }
+
+.hero {
+  min-height: 520px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 35px 20px;
+  background:
+  linear-gradient(#0007,#000a),
+  url('https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=1200') center/cover;
+}
+
+.hero small {
+  color: #d6b66b;
+  letter-spacing: 5px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  line-height: 1.1;
+  margin: 20px 0;
+  font-weight: 900;
+}
+
+.hero p {
+  color: #ddd;
+  line-height: 1.7;
+}
+
+.btn {
+  display: inline-block;
+  background: #c7a45e;
+  color: #080808;
+  padding: 15px 28px;
+  margin-top: 25px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.section-title {
+  text-align: center;
+  padding: 55px 10px 25px;
+}
+
+.section-title small {
+  color: #c7a45e;
+  letter-spacing: 4px;
+}
+
+.section-title h2 {
+  font-size: 28px;
+  margin-top: 12px;
+  letter-spacing: 2px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 12px;
+}
+
+.product {
+  background: #151515;
+  padding-bottom: 18px;
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.product h3 {
+  font-size: 14px;
+  margin: 13px 4px 8px;
+}
+
+.product p {
+  color: #c7a45e;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.order {
+  display: inline-block;
+  color: #d6b66b;
+  border: 1px solid #b99a55;
+  padding: 9px 12px;
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.banner {
+  margin: 35px 12px;
+  padding: 65px 15px;
+  text-align: center;
+  background: #171717;
+  border: 1px solid #66522d;
+}
+
+.banner h2 {
+  font-size: 30px;
+  color: #d6b66b;
+}
+
+.banner p {
+  color: #ccc;
+  margin-top: 15px;
+  line-height: 1.7;
+}
+
+.about {
+  padding: 50px 25px;
+  text-align: center;
+  background: #111;
+}
+
+.about h2 {
+  color: #d6b66b;
+  margin-bottom: 18px;
+}
+
+.about p {
+  color: #bbb;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 15px;
+  color: #999;
+  font-size: 12px;
+  line-height: 2;
+  border-top: 1px solid #554525;
+}
+
+footer strong {
+  color: #d6b66b;
+  font-size: 20px;
+  letter-spacing: 4px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">NOIR MEN</div>
+  <div class="tagline">PREMIUM STREETWEAR</div>
+</header>
+
+<nav>
+  <a href="#home">HOME</a>
+  <a href="#shop">SHOP</a>
+  <a href="#about">ABOUT</a>
+</nav>
+
+<section class="hero" id="home">
+  <small>WELCOME TO NOIR MEN</small>
+  <h1>OVERSIZED.<br>UNAPOLOGETIC.</h1>
+  <p>Not Just Clothes. It's Your Identity.<br>Discover The New Streetwear Culture.</p>
+  <a href="#shop" class="btn">SHOP COLLECTION</a>
+</section>
+
+<div class="section-title" id="shop">
+  <small>THE NEW COLLECTION</small>
+  <h2>SHOP OUR STYLE</h2>
+</div>
+
+<div class="products">
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="Oversized T-shirt">
+    <h3>SUPER BAGGY TEE</h3>
+    <p>₹799</p>
+    <a class="order" href="https://wa.me/91XXXXXXXXXX">ORDER NOW</a>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600" alt="Oversized hoodie">
+    <h3>OVERSIZED HOODIE</h3>
+    <p>₹1,499</p>
+    <a class="order" href="https://wa.me/91XXXXXXXXXX">ORDER NOW</a>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1627225924765-552d49cf47ad?w=600" alt="Henley shirt">
+    <h3>PREMIUM HENLEY</h3>
+    <p>₹999</p>
+    <a class="order" href="https://wa.me/91XXXXXXXXXX">ORDER NOW</a>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=600" alt="Printed shirt">
+    <h3>GRAPHIC PRINT TEE</h3>
+    <p>₹899</p>
+    <a class="order" href="https://wa.me/91XXXXXXXXXX">ORDER NOW</a>
+  </div>
+
+</div>
+
+<section class="banner">
+  <h2>BE DIFFERENT.</h2>
+  <p>Wear Your Confidence.<br>Own Your Style.<br>Welcome To The Streetwear Revolution.</p>
+  <a href="#shop" class="btn">EXPLORE MORE</a>
+</section>
+
+<section class="about" id="about">
+  <h2>ABOUT NOIR MEN</h2>
+  <p>
+    NOIR MEN is made for those who create
+    their own identity. From oversized fits
+    to bold graphics, we bring you modern
+    streetwear with premium style.
+    <br><br>
+    YOUR STYLE. YOUR RULES.
+  </p>
+</section>
+
+<footer>
+  <strong>NOIR MEN</strong>
+  <p>PREMIUM STREETWEAR</p>
+  <p>Instagram | Contact Us</p>
+  <p>© 2026 NOIR MEN. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
